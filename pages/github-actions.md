@@ -37,6 +37,8 @@ For the full list visit the [GitHub Actions](https://git.code-maven.com/github-a
 * [Environment variables](https://github.com/szabgab/github-actions-environment-variables)
 * [Check the owner](https://github.com/Code-Maven/github-actions-dont-run-in-forks/) - don't run in forks.
 
+* [Sculpin](https://github.com/szabgab/sculpin.code-maven.com/)
+
 * [Run only on the main branch and the pr/* branches](https://github.com/szabgab/github-actions-for-pr-branches) to reduce CI runs in the organization, but allow CI runs for contributors in their forks
 
 * [Create Reusable Github Action workflow](https://github.com/szabgab/github-actions-reusable-workflow) and use it in another workflow file
